@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Money Converter</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/a81368914c.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <form action="#">
+        <div class="wrapper">
+            <header>Currency Money</header>
+
+            <div class="amount">
+                <p>Enter Amount</p>
+                <input type="text" value="1">
+            </div>
+
+            <div class="drop-list">
+                <div class="from">
+                    <p>From</p>
+                    <div class="select-box">
+                        <img src="https://flagsapi.com/US/shiny/64.png" alt="flag">
+                        <select></select>
+                    </div>
+                </div>
+                <div class="icon"><i class="fas fa-exchange-alt"></i></div>
+                <div class="to">
+                    <p>To</p>
+                    <div class="select-box">
+                        <img src="https://flagsapi.com/ID/shiny/64.png" alt="flag">
+                        <select></select>
+                    </div>
+                </div>
+            </div>
+
+            <div class="exchange-rate">1 USD = 0 IDR</div>
+            <button class="getExchangeRate">Get Exchange Rate</button>
+        </div>
+    </form>
+
+    <script src="country.js"></script>
+    <script src="calc.js"></script>
+</body>
+
+</html>
